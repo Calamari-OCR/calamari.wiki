@@ -47,12 +47,34 @@ Example structure:
 ```
 Call
 ```
-calamari-train --files train/*.png --dataset PAGE
-calamari-predict --files test/*.png --dataset PAGE
+calamari-train --files train/*.png --dataset PAGEXML
+calamari-predict --files test/*.png --dataset PAGEXML
 ```
 
 ## Abbyy
 Use `--dataset AABBYY` to switch mode.
+Provide page images as `--files`, the corresponding `xml` files must end with `.abbyy.xml`.
+
+Example structure:
+```
++ train
+  - 0001.png
+  - 0001.abbyy.xml
+  - 0002.png
+  - 0002.abbyy.xml
+  - ...
++ test
+  - 1001.png
+  - 1001.abbyy.xml
+  - 1002.png
+  - 1002.abbyy.xml
+  - ...
+```
+Call
+```
+calamari-train --files train/*.png --dataset ABBYY
+calamari-predict --files test/*.png --dataset ABBYY
+```
 
 ## HDF5
 Use `--dataset HDF5` to switch mode.
