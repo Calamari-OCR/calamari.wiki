@@ -24,7 +24,7 @@ from calamari_ocr.ocr import DataSetType, DataSetMode
 data = create_dataset(
   DataSetType.RAW,  # if you already have np.arrays or DataSetType.File to load from the filesystem
   DataSetMode.PREDICT,
-  images=raw_images_or_path_to_images,
+  images=raw_images_or_paths_to_images,
 )
 for prediction, sample in predictor.predict_dataset(data):
     pass
@@ -37,7 +37,7 @@ from calamari_ocr.ocr import DataSetType, DataSetMode
 data = create_dataset(
   DataSetType.FILE,  # DataSetType.PAGEXML, ... depending on your data
   DataSetMode.PREDICT,
-  images=path_to_images,
+  images=paths_to_images,
 )
 for prediction, sample in predictor.predict_dataset(data):
     pass
