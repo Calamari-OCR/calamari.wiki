@@ -82,8 +82,8 @@ Use `--dataset HDF5` to switch mode.
 The content of a hd5-is:
 * `images`: list of raw images
 * `images_dims`: the shape of the images (numpy arrays)
-* `codec`: integer mapping to decode the `transcriptions` (ASCII)
-* `transcriptions`: list of encoded transcriptions using the codec
+* `codec`: integer mapping to decode the `transcripts` (ASCII)
+* `transcripts`: list of encoded transcriptions using the codec
 
 Call
 ```
